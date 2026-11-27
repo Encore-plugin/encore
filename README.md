@@ -65,7 +65,7 @@ place to work, so I'm sharing it for free – maybe it helps you too. The longer
 ## Support
 
 Encore is free and stays free; if you'd like to say thanks, a donation is completely voluntary:
-[PayPal]([PAYPAL URL]) · [Ko-fi]([KO-FI URL]).
+[donate via PayPal](https://www.paypal.com/paypalme/SuperrVenca1).
 
 Found a bug? [Open an issue](https://github.com/Encore-plugin/encore/issues/new/choose) or write to
 encore-play@protonmail.com.
