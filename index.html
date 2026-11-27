@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Encore for Apple Music – album art on every Stream Deck key</title>
+	<meta name="description" content="A Stream Deck plugin for the Apple Music app on Windows: album art across your keys, big scrolling track info, playback controls and one-press playlists.">
+	<meta property="og:title" content="Encore for Apple Music">
+	<meta property="og:description" content="Album art across your Stream Deck keys, big track info and one-press playlists for Apple Music on Windows.">
+	<meta property="og:image" content="img/gallery/01-hero.png">
+	<link rel="icon" href="img/icon.png">
+	<link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="wrap top">
+		<a class="brand" href="./">Encore</a>
+		<nav aria-label="Sections">
+			<a href="#keys">Keys</a>
+			<a href="#playlists">Playlists</a>
+			<a href="#languages">Languages</a>
+			<a href="#requirements">Requirements</a>
+			<a href="story.html">Story</a>
+		</nav>
+	</header>
+
+	<main>
+		<section class="wrap hero">
+			<div class="hero-copy">
+				<h1>Album art on every key.</h1>
+				<p class="lede">Encore turns your Stream Deck into a now-playing screen for the Apple Music app on Windows: the cover across nine keys, the title in big letters, the controls right next to it.</p>
+				<a class="cta" href="https://github.com/Encore-plugin/encore/releases/latest/download/Encore-for-Apple-Music.streamDeckPlugin">Download Encore – free</a>
+				<p class="fineprint">For Windows 10 and 11. <a href="https://github.com/Encore-plugin/encore/releases/latest">Release notes</a> · <a href="https://github.com/Encore-plugin/encore#readme">How to install</a> · <a href="story.html">Why I made it</a></p>
+			</div>
+
+			<div class="deck deck--hero" role="img" aria-label="A 15-key Stream Deck showing an album cover spread across nine keys, the track title on the bottom row, and playback keys on both sides">
+				<div class="keys">
+					<span class="key"><img src="img/keys/dark-back.svg" alt=""></span>
+					<span class="key art" style="--i:0"><img src="img/keys/dark-grid-0-0.svg" alt=""></span>
+					<span class="key art" style="--i:1"><img src="img/keys/dark-grid-1-0.svg" alt=""></span>
+					<span class="key art" style="--i:2"><img src="img/keys/dark-grid-2-0.svg" alt=""></span>
+					<span class="key"><img src="img/keys/dark-prev.svg" alt=""></span>
+
+					<span class="key"><img src="img/keys/dark-shuffle.svg" alt=""></span>
+					<span class="key art" style="--i:3"><img src="img/keys/dark-grid-0-1.svg" alt=""></span>
+					<span class="key art" style="--i:4"><img src="img/keys/dark-grid-1-1.svg" alt=""></span>
+					<span class="key art" style="--i:5"><img src="img/keys/dark-grid-2-1.svg" alt=""></span>
+					<span class="key"><img src="img/keys/dark-playpause.svg" alt=""></span>
+
+					<span class="key"><img src="img/keys/dark-library.svg" alt=""></span>
+					<span class="key art cycle" style="--i:6"><img src="img/keys/dark-grid-0-2-0.svg" alt=""><img src="img/keys/dark-grid-0-2-1.svg" alt=""><img src="img/keys/dark-grid-0-2-2.svg" alt=""></span>
+					<span class="key art cycle" style="--i:7"><img src="img/keys/dark-grid-1-2-0.svg" alt=""><img src="img/keys/dark-grid-1-2-1.svg" alt=""><img src="img/keys/dark-grid-1-2-2.svg" alt=""></span>
+					<span class="key art cycle" style="--i:8"><img src="img/keys/dark-grid-2-2-0.svg" alt=""><img src="img/keys/dark-grid-2-2-1.svg" alt=""><img src="img/keys/dark-grid-2-2-2.svg" alt=""></span>
+					<span class="key"><img src="img/keys/dark-next.svg" alt=""></span>
+				</div>
+			</div>
+		</section>
+
+		<section class="band band--deep" id="keys">
+			<div class="wrap">
+				<h2>What the keys show</h2>
+				<div class="features">
+					<div class="feature">
+						<div class="tiles"><img src="img/keys/np-light.svg" alt="Now Playing key with album art, title and artist"></div>
+						<h3>The track you're hearing</h3>
+						<p>Now Playing shows the cover, title and artist on one key. Press it to open the music screen, hold it to pause.</p>
+					</div>
+					<div class="feature">
+						<div class="tiles tiles--strip">
+							<img src="img/keys/light-grid-0-2-0.svg" alt=""><img src="img/keys/light-grid-1-2-0.svg" alt=""><img src="img/keys/light-grid-2-2-0.svg" alt="">
+						</div>
+						<h3>Big enough to read from your chair</h3>
+						<p>Track, artist and album take turns in large letters across a row of keys, with a progress bar underneath. Long titles scroll.</p>
+					</div>
+					<div class="feature">
+						<div class="tiles">
+							<img src="img/keys/light-shuffle.svg" alt="Shuffle key, highlighted"><img src="img/keys/light-playpause.svg" alt="Pause key">
+						</div>
+						<h3>Controls that keep up</h3>
+						<p>Play and pause, skip, shuffle and repeat follow the Apple Music app, so a highlighted key means the mode is on.</p>
+					</div>
+				</div>
+				<p class="quiet" style="margin-top:48px">Put Album Art Grid on any rectangle of keys – 2×2, 3×3, 4×2. Encore works out the layout and allows for the frame between the keys, so the picture lines up.</p>
+			</div>
+		</section>
+
+		<section class="band" id="playlists">
+			<div class="wrap split">
+				<div class="stack">
+					<h2>Your playlists, one press away</h2>
+					<ol class="steps">
+						<li><p>In Apple Music, open ••• on a playlist, station or album and choose Share, then Copy Link.</p></li>
+						<li><p>Paste the link into a Playlist key. The key picks up the artwork and title.</p></li>
+						<li><p>Press the key. Encore opens it, starts playing and tucks Apple Music away again. A countdown shows while it starts.</p></li>
+					</ol>
+					<p class="quiet">Personal mixes and stations work too, and they keep updating as Apple refreshes them.</p>
+				</div>
+				<div class="deck deck--hero" role="img" aria-label="The playlists page: twelve playlist keys with artwork, one of them counting down while it starts">
+					<div class="keys">
+						<span class="key"><img src="img/keys/pl-nowplaying.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-0.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-1.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-2.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-3.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-playpause.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-4.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-5.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-6.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-7.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-back.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-8.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-9.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-10.svg" alt=""></span>
+						<span class="key"><img src="img/keys/pl-11.svg" alt=""></span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="band band--deep" id="colors">
+			<div class="wrap">
+				<h2>Light, dark, black or your own</h2>
+				<p style="margin-top:20px">Pick a preset, or set the background, icon and accent colors for all keys at once. Any single key can have its own colors too.</p>
+				<div class="themes">
+					<figure>
+						<div class="deck deck--small" aria-hidden="true">
+							<div class="keys">
+								<span class="key"><img src="img/keys/light-back.svg" alt=""></span><span class="key"><img src="img/keys/light-grid-0-0.svg" alt=""></span><span class="key"><img src="img/keys/light-grid-1-0.svg" alt=""></span><span class="key"><img src="img/keys/light-grid-2-0.svg" alt=""></span><span class="key"><img src="img/keys/light-prev.svg" alt=""></span>
+								<span class="key"><img src="img/keys/light-shuffle.svg" alt=""></span><span class="key"><img src="img/keys/light-grid-0-1.svg" alt=""></span><span class="key"><img src="img/keys/light-grid-1-1.svg" alt=""></span><span class="key"><img src="img/keys/light-grid-2-1.svg" alt=""></span><span class="key"><img src="img/keys/light-playpause.svg" alt=""></span>
+								<span class="key"><img src="img/keys/light-library.svg" alt=""></span><span class="key"><img src="img/keys/light-grid-0-2-0.svg" alt=""></span><span class="key"><img src="img/keys/light-grid-1-2-0.svg" alt=""></span><span class="key"><img src="img/keys/light-grid-2-2-0.svg" alt=""></span><span class="key"><img src="img/keys/light-next.svg" alt=""></span>
+							</div>
+						</div>
+						<figcaption>Light</figcaption>
+					</figure>
+					<figure>
+						<div class="deck deck--small" aria-hidden="true">
+							<div class="keys">
+								<span class="key"><img src="img/keys/dark-back.svg" alt=""></span><span class="key"><img src="img/keys/dark-grid-0-0.svg" alt=""></span><span class="key"><img src="img/keys/dark-grid-1-0.svg" alt=""></span><span class="key"><img src="img/keys/dark-grid-2-0.svg" alt=""></span><span class="key"><img src="img/keys/dark-prev.svg" alt=""></span>
+								<span class="key"><img src="img/keys/dark-shuffle.svg" alt=""></span><span class="key"><img src="img/keys/dark-grid-0-1.svg" alt=""></span><span class="key"><img src="img/keys/dark-grid-1-1.svg" alt=""></span><span class="key"><img src="img/keys/dark-grid-2-1.svg" alt=""></span><span class="key"><img src="img/keys/dark-playpause.svg" alt=""></span>
+								<span class="key"><img src="img/keys/dark-library.svg" alt=""></span><span class="key"><img src="img/keys/dark-grid-0-2-0.svg" alt=""></span><span class="key"><img src="img/keys/dark-grid-1-2-0.svg" alt=""></span><span class="key"><img src="img/keys/dark-grid-2-2-0.svg" alt=""></span><span class="key"><img src="img/keys/dark-next.svg" alt=""></span>
+							</div>
+						</div>
+						<figcaption>Dark</figcaption>
+					</figure>
+					<figure>
+						<div class="deck deck--small" aria-hidden="true">
+							<div class="keys">
+								<span class="key"><img src="img/keys/black-back.svg" alt=""></span><span class="key"><img src="img/keys/black-grid-0-0.svg" alt=""></span><span class="key"><img src="img/keys/black-grid-1-0.svg" alt=""></span><span class="key"><img src="img/keys/black-grid-2-0.svg" alt=""></span><span class="key"><img src="img/keys/black-prev.svg" alt=""></span>
+								<span class="key"><img src="img/keys/black-shuffle.svg" alt=""></span><span class="key"><img src="img/keys/black-grid-0-1.svg" alt=""></span><span class="key"><img src="img/keys/black-grid-1-1.svg" alt=""></span><span class="key"><img src="img/keys/black-grid-2-1.svg" alt=""></span><span class="key"><img src="img/keys/black-playpause.svg" alt=""></span>
+								<span class="key"><img src="img/keys/black-library.svg" alt=""></span><span class="key"><img src="img/keys/black-grid-0-2-0.svg" alt=""></span><span class="key"><img src="img/keys/black-grid-1-2-0.svg" alt=""></span><span class="key"><img src="img/keys/black-grid-2-2-0.svg" alt=""></span><span class="key"><img src="img/keys/black-next.svg" alt=""></span>
+							</div>
+						</div>
+						<figcaption>Black</figcaption>
+					</figure>
+				</div>
+			</div>
+		</section>
+
+		<section class="band" id="languages">
+			<div class="wrap">
+				<h2>Speaks nine languages</h2>
+				<p style="margin-top:20px">Encore follows the language of your Stream Deck app, or you pick one in its settings – including Czech, which the Stream Deck app itself doesn't offer.</p>
+				<div class="languages">
+					<figure><img src="img/keys/lang-en-back.svg" alt=""><figcaption lang="en">English</figcaption></figure>
+					<figure><img src="img/keys/lang-cs-back.svg" alt=""><figcaption lang="cs">Čeština</figcaption></figure>
+					<figure><img src="img/keys/lang-de-back.svg" alt=""><figcaption lang="de">Deutsch</figcaption></figure>
+					<figure><img src="img/keys/lang-es-back.svg" alt=""><figcaption lang="es">Español</figcaption></figure>
+					<figure><img src="img/keys/lang-fr-back.svg" alt=""><figcaption lang="fr">Français</figcaption></figure>
+					<figure><img src="img/keys/lang-ja-back.svg" alt=""><figcaption lang="ja">日本語</figcaption></figure>
+					<figure><img src="img/keys/lang-ko-back.svg" alt=""><figcaption lang="ko">한국어</figcaption></figure>
+					<figure><img src="img/keys/lang-zh_CN-back.svg" alt=""><figcaption lang="zh-Hans">简体中文</figcaption></figure>
+					<figure><img src="img/keys/lang-zh_TW-back.svg" alt=""><figcaption lang="zh-Hant">繁體中文</figcaption></figure>
+				</div>
+			</div>
+		</section>
+
+		<section class="band band--deep" id="requirements">
+			<div class="wrap">
+				<h2>Before you install</h2>
+				<ul class="facts">
+					<li><strong>Windows 10 or 11</strong>With the Apple Music app from the Microsoft Store. Mac isn't supported yet.</li>
+					<li><strong>Stream Deck app 7.1 or later</strong>Works with any Stream Deck that has keys. The ready-made music screen is laid out for the 15-key model; on others you place the keys yourself.</li>
+					<li><strong>An internet connection for artwork</strong>Covers come from Apple's public catalog. Very rare tracks may show a music note instead.</li>
+					<li><strong>Playlists show Apple Music briefly</strong>Windows brings the app to the front for a second or two while a playlist opens, then Encore hides it again.</li>
+					<li><strong>No account, no tracking</strong>Everything runs on your PC. Read the <a href="privacy.html">privacy policy</a>.</li>
+					<li><strong>Other players</strong>When Apple Music isn't running, track info and basic controls follow whatever Windows is playing.</li>
+				</ul>
+			</div>
+		</section>
+	</main>
+
+	<footer class="wrap foot">
+		<div class="row">
+			<a class="cta" href="https://github.com/Encore-plugin/encore/releases/latest/download/Encore-for-Apple-Music.streamDeckPlugin">Download Encore – free</a>
+			<p id="support">Encore is free; donations are voluntary:
+				<!-- TODO: replace the two # with the PayPal / Ko-fi links -->
+				<a href="#">PayPal</a> · <a href="#">Ko-fi</a></p>
+			<p><a href="https://github.com/Encore-plugin/encore#readme">README</a> · <a href="https://github.com/Encore-plugin/encore/issues">Report a bug</a> · <a href="mailto:encore-play@protonmail.com">E-mail</a> · <a href="privacy.html">Privacy policy</a></p>
+		</div>
+		<p class="legal">Apple Music is a trademark of Apple Inc., registered in the U.S. and other countries. Encore is an independent product and is not affiliated with, endorsed by, or sponsored by Apple Inc. Elgato and Stream Deck are trademarks of Corsair Memory, Inc. Album artwork shown on this page is original artwork made for illustration.</p>
+	</footer>
+</body>
+</html>

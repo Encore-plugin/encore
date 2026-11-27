@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Privacy policy – Encore for Apple Music</title>
+	<meta name="description" content="Encore for Apple Music collects no personal data. What the plugin processes on your PC and which Apple services it contacts.">
+	<link rel="icon" href="img/icon.png">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="wrap top">
+		<a class="brand" href="./">Encore</a>
+	</header>
+	<!-- Keep in sync with docs/PRIVACY.md -->
+	<main class="wrap doc">
+		<h1>Privacy policy</h1>
+		<p class="quiet">Last updated: November 2026</p>
+		<p>Encore for Apple Music (“the plugin”) is a Stream Deck plugin that runs locally on your Windows PC.</p>
+
+		<h2>Data we collect</h2>
+		<p><strong>None.</strong> The plugin has no accounts, analytics, telemetry, crash reporting or advertising, and it sends no data to the plugin’s author.</p>
+
+		<h2>Data processed locally</h2>
+		<ul>
+			<li>The current track (title, artist, album, playback state, progress) read from Windows media controls.</li>
+			<li>Button states of the Apple Music window (shuffle, repeat, favorite) read via Windows UI Automation.</li>
+			<li>Your key settings (Apple Music links, titles, colors, language), stored by the Stream Deck app on your PC.</li>
+			<li>Log files in the plugin folder (track titles and links may appear in them). They never leave your PC unless you send them to support yourself.</li>
+		</ul>
+
+		<h2>Network requests</h2>
+		<p>The plugin contacts only Apple’s public services, without any sign-in:</p>
+		<table>
+			<thead><tr><th>Service</th><th>Purpose</th><th>Data sent</th></tr></thead>
+			<tbody>
+				<tr><td>itunes.apple.com (iTunes Search API)</td><td>Find album art for the current track</td><td>Artist and track title, store country (your Windows region)</td></tr>
+				<tr><td>is*-ssl.mzstatic.com</td><td>Download artwork images</td><td>Image URL</td></tr>
+				<tr><td>music.apple.com</td><td>Title and artwork of playlist and station links you paste</td><td>The link you pasted, your Windows display language</td></tr>
+			</tbody>
+		</table>
+		<p>These requests are subject to <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>. The plugin reads the Windows display language and region (for example “cs-CZ” and “CZ”) locally to request page titles and album art in the matching language and store; nothing else is derived from them. The settings panels are fully bundled with the plugin and load nothing from the internet.</p>
+
+		<h2>This website</h2>
+		<p>This page uses no cookies, analytics or third-party resources; its fonts are served from this site.</p>
+
+		<h2>Children</h2>
+		<p>The plugin is not directed at children and collects no information from anyone.</p>
+
+		<h2>Changes</h2>
+		<p>Changes to this policy are published with new plugin versions and on this page.</p>
+
+		<h2>Contact</h2>
+		<p>Questions or support: <a href="mailto:encore-play@protonmail.com">encore-play@protonmail.com</a></p>
+	</main>
+	<footer class="wrap foot">
+		<p class="legal">Apple Music is a trademark of Apple Inc. Encore is an independent product and is not affiliated with, endorsed by, or sponsored by Apple Inc. Elgato and Stream Deck are trademarks of Corsair Memory, Inc.</p>
+	</footer>
+</body>
+</html>
