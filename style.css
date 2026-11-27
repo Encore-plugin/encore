@@ -197,3 +197,29 @@ p { margin: 0; max-width: 62ch; }
 @media (max-width: 560px) {
 	.top nav { display: none; }
 }
+
+/* --- donate note after Download (donate.js) ------------------------------------------------ */
+.thanks {
+	width: min(460px, calc(100vw - 32px));
+	max-width: none;
+	max-height: calc(100dvh - 32px);
+	overflow: auto;
+	padding: clamp(24px, 6vw, 36px);
+	border: 0;
+	border-radius: 24px;
+	background: var(--paper);
+	color: var(--ink);
+	font: inherit;
+	box-shadow: 0 24px 64px rgb(0 0 0 / 0.3);
+}
+.thanks::backdrop { background: rgb(20 22 27 / 0.55); }
+.thanks[open] { display: grid; gap: 14px; animation: thanks-in 0.25s ease-out; }
+.thanks h2 { font-size: 2rem; }
+.thanks p { font-size: 1.05rem; }
+.thanks-icon { width: 56px; height: 56px; border-radius: 14px; }
+.thanks-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 10px; }
+.thanks-close { font: inherit; font-size: 1rem; color: var(--mist); background: none; border: 0; padding: 8px 4px; cursor: pointer; text-decoration: underline; text-underline-offset: 0.18em; }
+.thanks-close:hover { color: var(--ink); }
+.thanks-close:focus-visible { outline: 3px solid var(--cobalt); outline-offset: 3px; border-radius: 4px; }
+@keyframes thanks-in { from { opacity: 0; transform: translateY(12px); } }
+@media (prefers-reduced-motion: reduce) { .thanks[open] { animation: none; } }
